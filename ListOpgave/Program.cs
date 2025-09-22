@@ -6,33 +6,32 @@ class Program
 {
     static void Main(string[] args)
     {
-        List<int> tal = new List<int>();
-        Console.WriteLine("Indtast 5 heltal (tryk Enter efter hver):");
+        List<int> tal = new List<int>(); //Laver en liste der kan indeholde heltal
 
-        while (tal.Count < 5)
+
+        Console.WriteLine("Indtast 5 heletal:");
+
+        for (int i = 0; i < 5; i++) //Laver en for loop der køre 5 gange
         {
-            Console.Write($"Tal #{tal.Count + 1}: ");
-            string input = Console.ReadLine();
-            if (int.TryParse(input, out int værdi))
-            {
-                tal.Add(værdi);
-            }
-            else
-            {
-                Console.WriteLine("Ugyldigt tal. Prøv igen.");
-            }
+            Console.Write($"Tal #{i + 1}:"); //Printer Tal #1, Tal #2 osv.
+            int input = int.Parse(Console.ReadLine());//Læser brugerens input og laver det om til en int
+            tal.Add(input); //Tilføjer brugerens input til listen
         }
+        Console.WriteLine("Du har indtastet følgende tal:");
+        foreach (int t in tal)
+        { //
+            Console.WriteLine(t); //Printer alle tallene i listen
+        }
+        int sum = tal.Sum(); //Laver en variabel der indeholder summen af alle tallene i listen
+        double gennemsnit = tal.Average(); //Laver en variabel der indeholder
+        Console.WriteLine($"Summen af tallene er: {sum}"); //Printer summen af alle tallene i listen
 
-        int sum = tal.Sum();
-        double gennemsnit = tal.Average();
-        int min = tal.Min();
         int max = tal.Max();
+        int min = tal.Min();
+        Console.WriteLine($"Største tal: {max}");
+        Console.WriteLine($"Mindste tal: {min}");
 
-        Console.WriteLine();
-        Console.WriteLine($"Tal: {string.Join(", ", tal)}");
-        Console.WriteLine($"Sum: {sum}");
-        Console.WriteLine($"Gns.: {gennemsnit}");
-        Console.WriteLine($"Min: {min}");
-        Console.WriteLine($"Max: {max}");
+        
     }
-}
+    }
+
