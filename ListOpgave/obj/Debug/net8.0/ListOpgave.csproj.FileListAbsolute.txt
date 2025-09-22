@@ -1,0 +1,14 @@
+C:\Users\leonl\OneDrive\Skrivebord\ListOpgave\ListOpgave\bin\Debug\net8.0\ListOpgave.exe
+C:\Users\leonl\OneDrive\Skrivebord\ListOpgave\ListOpgave\bin\Debug\net8.0\ListOpgave.deps.json
+C:\Users\leonl\OneDrive\Skrivebord\ListOpgave\ListOpgave\bin\Debug\net8.0\ListOpgave.runtimeconfig.json
+C:\Users\leonl\OneDrive\Skrivebord\ListOpgave\ListOpgave\bin\Debug\net8.0\ListOpgave.dll
+C:\Users\leonl\OneDrive\Skrivebord\ListOpgave\ListOpgave\bin\Debug\net8.0\ListOpgave.pdb
+C:\Users\leonl\OneDrive\Skrivebord\ListOpgave\ListOpgave\obj\Debug\net8.0\ListOpgave.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leonl\OneDrive\Skrivebord\ListOpgave\ListOpgave\obj\Debug\net8.0\ListOpgave.AssemblyInfoInputs.cache
+C:\Users\leonl\OneDrive\Skrivebord\ListOpgave\ListOpgave\obj\Debug\net8.0\ListOpgave.AssemblyInfo.cs
+C:\Users\leonl\OneDrive\Skrivebord\ListOpgave\ListOpgave\obj\Debug\net8.0\ListOpgave.csproj.CoreCompileInputs.cache
+C:\Users\leonl\OneDrive\Skrivebord\ListOpgave\ListOpgave\obj\Debug\net8.0\ListOpgave.dll
+C:\Users\leonl\OneDrive\Skrivebord\ListOpgave\ListOpgave\obj\Debug\net8.0\refint\ListOpgave.dll
+C:\Users\leonl\OneDrive\Skrivebord\ListOpgave\ListOpgave\obj\Debug\net8.0\ListOpgave.pdb
+C:\Users\leonl\OneDrive\Skrivebord\ListOpgave\ListOpgave\obj\Debug\net8.0\ListOpgave.genruntimeconfig.cache
+C:\Users\leonl\OneDrive\Skrivebord\ListOpgave\ListOpgave\obj\Debug\net8.0\ref\ListOpgave.dll
